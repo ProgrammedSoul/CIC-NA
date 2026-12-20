@@ -1,6 +1,7 @@
 Common Inventions and Creations (No Anthropic)
 CIC-NA-BY-1.0
 LicenseRef-CIC-NA-BY-1.0
+https://github.com/ProgrammedSoul/CIC-NA
 
 THE OFFER
 
