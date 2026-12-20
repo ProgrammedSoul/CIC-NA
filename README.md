@@ -1,5 +1,7 @@
 # CIC-NA — Common Inventions and Creations (No Anthropic)
 
+[简体中文](README.zh-CN.md) · [Choose a license](https://programmedsoul.github.io/CIC-NA/) · [Copy a Markdown badge](badges/README.md)
+
 **CC-inspired terms for sharing creative work with everyone except Anthropic, PBC.**
 
 CIC-NA is an independent family of licenses for drawings, designs, schematics, artwork, documentation and other creative work. Creators choose whether to require credit, allow commercial use or permit others to share revisions. Every identifier starts with **CIC-NA**. The **NA** stands for **No Anthropic**.
@@ -54,6 +56,10 @@ Shade, revision 2 — © 2026 [creator]
 The shade model and illustrated guide are licensed under CIC-NA-BY-SA-1.0.
 See LICENSE.txt for terms. The supplier's datasheet is excluded.
 ```
+
+For a README, use the matching [Markdown badge](badges/README.md) alongside your notice.
+
+[![CIC-NA-BY-SA-1.0](https://raw.githubusercontent.com/ProgrammedSoul/CIC-NA/main/badges/CIC-NA-BY-SA-1.0.svg)](https://github.com/ProgrammedSoul/CIC-NA/blob/main/licenses/CIC-NA-BY-SA-1.0.txt)
 
 A print shop can put the credit and license details on a package insert. A maker can test a new relief pattern privately. If they distribute the revised sculpture, they credit the original, describe the change and license their contribution on the same terms. CIC-NA does not require them to publish the CAD files.
 
