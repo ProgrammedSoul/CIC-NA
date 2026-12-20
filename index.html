@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2221.56mm%22%20height%3D%2220mm%22%20viewBox%3D%220%200%2021.56%2020%22%3E%3Cpath%20fill%3D%22%23164bc4%22%20fill-rule%3D%22evenodd%22%20d%3D%22M0%2012.25L1.75%2010.5L4.3%2010.5L7.11%200L12.7%200L15.51%2010.5L21.56%2010.5L21.56%2016L18.06%2016L18.06%2014L16.45%2014L18.06%2020L14.56%2020L12.95%2014L6.86%2014L5.25%2020L1.75%2020L3.36%2014L1.75%2014ZM7.8%2010.5L12.01%2010.5L10.4%204.5L9.4%204.5Z%22%2F%3E%3C%2Fsvg%3E">
 <title>CIC-NA · License chooser</title>
 <meta name="description" content="Choose one of 12 CIC-NA licenses for your creative work. Download the terms or copy a notice and Markdown badge.">
 <style>
@@ -13,7 +14,7 @@ main,nav,footer{max-width:1110px;margin:auto;padding:0 32px}
 nav,footer,.row,.choice,.tabs,.bar{display:flex;align-items:center}
 nav,footer,.row,.bar{justify-content:space-between}
 nav{height:74px;border-bottom:1px solid var(--line)}
-nav b{font:700 21px var(--mono);letter-spacing:-1px}
+nav>div{display:flex;align-items:center}nav svg{width:clamp(104px,29vw,135px);height:auto;display:block}
 nav small{margin-left:10px;color:var(--sub);font:13px var(--mono)}
 a{color:var(--blue);text-underline-offset:3px}
 button,input,textarea{font:inherit;color:inherit}
@@ -74,7 +75,7 @@ footer a{font-weight:600}
 </style>
 </head>
 <body>
-<nav><div><b>CIC-NA</b><small>v1.0</small></div><button id="language" lang="zh-Hans">简体中文</button></nav>
+<nav><div><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CIC-NA" viewBox="0 0 101.11 20.45"><path fill="#15233d" fill-rule="evenodd" d="M0 4.53L4.53 0L14.47 0L14.47 3.5L5.97 3.5L3.5 5.97L3.5 14.47L5.97 16.95L14.47 16.95L14.47 20.45L4.53 20.45L0 15.92ZM17.97 0L28.47 0L28.47 3.5L24.97 3.5L24.97 16.95L28.47 16.95L28.47 20.45L17.97 20.45L17.97 16.95L21.47 16.95L21.47 3.5L17.97 3.5ZM31.97 4.53L36.5 0L46.45 0L46.45 3.5L37.95 3.5L35.47 5.97L35.47 14.47L37.95 16.95L46.45 16.95L46.45 20.45L36.5 20.45L31.97 15.92ZM48.8 8.47L57.8 8.47L57.8 11.97L48.8 11.97Z"/><path fill="#164bc4" fill-rule="evenodd" d="M61.3 0L65.25 0L73.8 13.34L73.8 0L77.3 0L77.3 20.45L73.35 20.45L64.8 7.11L64.8 20.45L61.3 20.45ZM79.55 12.47L81.3 10.72L83.85 10.72L86.66 0.22L92.25 0.22L95.06 10.72L101.11 10.72L101.11 16.22L97.61 16.22L97.61 14.22L96 14.22L97.61 20.22L94.11 20.22L92.5 14.22L86.41 14.22L84.8 20.22L81.3 20.22L82.91 14.22L81.3 14.22ZM87.35 10.72L91.56 10.72L89.95 4.72L88.95 4.72Z"/></svg><small>v1.0</small></div><button id="language" lang="zh-Hans">简体中文</button></nav>
 <main>
 <header><h1 data-zh="选择许可证">Choose a license</h1>
 <p data-zh="选择作品的分享条件，下载许可全文，或复制适用于项目的许可声明和徽章。">Set the terms for sharing your work, then download the license or copy a notice and badge.</p></header>
@@ -108,7 +109,7 @@ footer a{font-weight:600}
 </div></section>
 </div>
 </main>
-<footer><a id="guide" data-zh="简体中文指南 ↗">Read the guide ↗</a><span data-zh="所有选择均在本地处理，许可条款以英文原文为准。">Your choices stay on this device. The English license text governs.</span><a href="https://github.com/ProgrammedSoul/CIC-NA">GitHub ↗</a></footer>
+<footer><a id="guide" data-zh="简体中文指南 ↗">Read the guide ↗</a><span data-zh="所有选择均在本地处理，许可条款以英文原文为准。">Your choices stay on this device. The English license text governs.</span><a href="https://github.com/ProgrammedSoul/CIC-NA/tree/main/logos" data-zh="标志文件 ↗">Logo files ↗</a><a href="https://github.com/ProgrammedSoul/CIC-NA">GitHub ↗</a></footer>
 <script>
 'use strict';
 // Keep download files available when the selector runs offline.

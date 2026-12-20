@@ -1,6 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="logos/CIC-NA-white.svg">
+  <img src="logos/CIC-NA.svg" width="244" alt="CIC-NA">
+</picture>
+
 # CIC-NA — Common Inventions and Creations（不向 Anthropic 授权）
 
-[English](README.md) · [选择许可证](https://programmedsoul.github.io/CIC-NA/#zh) · [复制 Markdown 徽章](badges/README.md)
+[English](README.md) · [选择许可证](https://programmedsoul.github.io/CIC-NA/#zh) · [复制 Markdown 徽章](badges/README.md) · [标志文件 · SVG 和 DXF](logos/README.md)
 
 **借鉴知识共享（Creative Commons）的许可思路，让创作者向公众分享作品，同时将 Anthropic, PBC 排除在授权范围之外。**
 

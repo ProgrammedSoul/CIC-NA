@@ -1,6 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="logos/CIC-NA-white.svg">
+  <img src="logos/CIC-NA.svg" width="244" alt="CIC-NA">
+</picture>
+
 # CIC-NA — Common Inventions and Creations (No Anthropic)
 
-[简体中文](README.zh-CN.md) · [Choose a license](https://programmedsoul.github.io/CIC-NA/) · [Copy a Markdown badge](badges/README.md)
+[简体中文](README.zh-CN.md) · [Choose a license](https://programmedsoul.github.io/CIC-NA/) · [Copy a Markdown badge](badges/README.md) · [Logo files · SVG and DXF](logos/README.md)
 
 **CC-inspired terms for sharing creative work with everyone except Anthropic, PBC.**
 
